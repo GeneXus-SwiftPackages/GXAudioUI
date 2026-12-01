@@ -10,8 +10,8 @@ let package = Package(
 			targets: ["GXAudioUIWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXAudioBL.git", exact: "5.0.0"),
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXAudioBL.git", exact: "5.0.4"),
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXAudioUIWrapper",
@@ -23,8 +23,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXAudioUI",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXAudioUI-5.0.0.xcframework.zip",
-			checksum: "45ac8475e004066475fd32aa52e7809100c64c24ce53651a085ed4623f91ecec"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXAudioUI-5.0.4.xcframework.zip",
+			checksum: "3a677d25c6d7cbecd64797c85c678353dff94dd61ef72312e9da0ccf5c1a6b1e"
 		)
 	]
 )
